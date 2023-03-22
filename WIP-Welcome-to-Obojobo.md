@@ -1,10 +1,14 @@
 # Welcome to Obojobo!
 
-If you are reading this you are likley a new developer joining our project. Obojobo can be alot up front but we are excited you are joining us and hope this can make the transition smooth.
+If you are reading this you are likley a new developer joining our project. Obojobo can be alot up front but we are excited you are joining us and hope this can make the transition smooth. [Obojobo](https://github.com/ucfopen/Obojobo)
 
 ## Setting up
 Before you can start working you need to set up your environment
 [Setting up a Developer Environment](https://github.com/ucfopen/Obojobo/wiki/Setting-up-a-developer-environment)
+
+## Starting up 
+Info about staring the project up can be found on the [Obojobo](https://github.com/ucfopen/Obojobo) read me
+Once the database is ready to go and you have starting runing `yarn dev` obojobo can usually be found at `https://127.0.0.1:8080/dev`
 
 Additionally some extras that may help you to install are
 * [React Developer Tools](https://react.dev/learn/react-developer-tools)
@@ -38,15 +42,20 @@ If you get stuck here is a outdated but still helpful guide through the issue [W
 Keep in mind the [Developer Code Style Guide](https://github.com/ucfopen/Obojobo/wiki/Developer-Code-Style-Guide) when writing and editing code.
 
 ## Reviewing Other PRs
+1. Add the user as remote if not added before 
+2. Fetch that remote and checkout the branch in question
+3. Review and test the code locally
+4. Leave feedback in the comments on Github and either approve or reject the PR
 
 ## Terminology & Tools
 As a new developer theres alot of words out there you may not have heard before. Please add new ones to this list as you learn more.
 
 ### Terms
 * Obojobo
-* Repository
-* Obonode
-* Obochunks
+* Repository - this is where the obojobo dashboard code and such is located
+* Obonode - 
+* Oboeditor - when you edit a module you open it up in the oboeditor
+* Obochunks - things like text, videos, equation etc that one adds to a modudle using the plus button in the oboeditor
 * PR - Pull Request
 * VS - Visual Studio
 
