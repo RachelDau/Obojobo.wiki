@@ -66,3 +66,7 @@ Here is a breakdown of the [Anatomy of an Obojobo Chunk](https://github.com/ucfo
 * obojobo-sections-assessment
 * obojobo-sections-content
 
+# Terms
+API
+Stores
+
