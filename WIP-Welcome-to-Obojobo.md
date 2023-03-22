@@ -1,16 +1,17 @@
 # Welcome to Obojobo!
 
-If you are reading this you are likley a new developer joining our project. Obojobo can be alot up front but we are excited you are joining us and hope this can make the transition smooth. [Obojobo](https://github.com/ucfopen/Obojobo)
-
+If you are reading this you are likley a new developer joining our project. Obojobo can be alot up front but we are excited you are joining us and hope this can make the transition smooth. 
+Checkout the Project Repository [Obojobo](https://github.com/ucfopen/Obojobo)
+[Webpage Intro](https://obojobo.ucf.edu/index.html)
 ## Setting up
 Before you can start working you need to set up your environment
 [Setting up a Developer Environment](https://github.com/ucfopen/Obojobo/wiki/Setting-up-a-developer-environment)
 
 ## Starting up 
 Info about staring the project up can be found on the [Obojobo](https://github.com/ucfopen/Obojobo) read me
-Once the database is ready to go and you have starting runing `yarn dev` obojobo can usually be found at `https://127.0.0.1:8080/dev`
+Once the database is ready to go and you have starting running `yarn dev` obojobo can usually be found at local host `https://127.0.0.1:8080/dev`
 
-Additionally some extras that may help you to install are
+Additionally, some extras that may help you to install are
 * [React Developer Tools](https://react.dev/learn/react-developer-tools)
 * Code Spell Checking VS Extension
 * Live Share VS Extentsion
@@ -28,16 +29,15 @@ The first issue new developers are assigned is this training issue [Red Alert](h
 If you get stuck here is a outdated but still helpful guide through the issue [Walkthrough of the Training Issue](https://github.com/ucfopen/Obojobo/wiki/UCF:-Walkthrough-of-the-Training-Issue)
 
 ## Fixing Issues
-
 1. Assign Yourself the Issue on Github
 2. Navigate Obojobo and find where the relevant code is
 3. Make your edits
-4. Test those edits and write unit tests if needed
+4. Test those edits and write unit tests if needed `yarn test`
 5. Open a PR and wait for others to review
 
 
 ### Unit Tests
-
+It is import to write unit tests in jests for anything you added to the code
 
 Keep in mind the [Developer Code Style Guide](https://github.com/ucfopen/Obojobo/wiki/Developer-Code-Style-Guide) when writing and editing code.
 
