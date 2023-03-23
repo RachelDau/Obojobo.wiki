@@ -23,7 +23,7 @@ Once the database is ready to go and you have starting running `yarn dev` obojob
 Obojobo is a lot of files, heres a few resources to help you find what you need
 ![Obojobo Architecture](https://user-images.githubusercontent.com/73479/118989994-81bb7380-b950-11eb-8632-a94ae3704827.png)
 
-Checkout this navigation glossary for a more specific breakdown of terms and functions [Glossary ](https://github.com/ucfopen/Obojobo/wiki/WIP:-Glossary:-Terms-and-Functions)
+Checkout this navigation glossary for a more specific breakdown of terms and functions ... to be finished
 
 ## Your First Test Issue
 The first issue new developers are assigned is this training issue [Red Alert](https://github.com/ucfopen/Obojobo/issues/89)
