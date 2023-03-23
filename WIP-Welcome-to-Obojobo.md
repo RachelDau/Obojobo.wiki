@@ -18,6 +18,8 @@ Once the database is ready to go and you have starting running `yarn dev` obojob
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/CnC3Dnfb48U" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 
+[![image](https://user-images.githubusercontent.com/112724541/227216358-d0707067-0b09-4269-9b3d-fc656e40426f.png)] (https://www.youtube.com/watch?v=CnC3Dnfb48U)
+
 ## Navigating Obojobo
 Obojobo is a lot of files, heres a few resources to help you find what you need
 ![Obojobo Architecture](https://user-images.githubusercontent.com/73479/118989994-81bb7380-b950-11eb-8632-a94ae3704827.png)
