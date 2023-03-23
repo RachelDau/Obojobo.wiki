@@ -16,8 +16,7 @@ Additionally, some extras that may help you to install are
 Info about staring the project up can be found on the [Obojobo](https://github.com/ucfopen/Obojobo) read me
 Once the database is ready to go and you have starting running `yarn dev` obojobo can usually be found at local host `https://127.0.0.1:8080/dev`
 
-[![image](https://user-images.githubusercontent.com/112724541/227216358-d0707067-0b09-4269-9b3d-fc656e40426f.png)](https://www.youtube.com/watch?v=CnC3Dnfb48U)
-[![IMAGE ALT TEXT HERE](https://user-images.githubusercontent.com/112724541/227216358-d0707067-0b09-4269-9b3d-fc656e40426f.png)](https://www.youtube.com/watch?v=CnC3Dnfb48U)
+[![starting up video](https://user-images.githubusercontent.com/112724541/227216358-d0707067-0b09-4269-9b3d-fc656e40426f.png)](https://www.youtube.com/watch?v=CnC3Dnfb48U)
 
 ## Navigating Obojobo
 Obojobo is a lot of files, heres a few resources to help you find what you need
