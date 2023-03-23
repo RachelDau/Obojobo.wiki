@@ -67,8 +67,8 @@ As a new developer theres a lot of words out there you may not have heard before
 
 ### Tools
 * 	React Js: [Component based JS library used to make Obojobo](https://reactjs.org/)
-*	Git
-*	Github: 
+*	Git: [git](https://git-scm.com/)
+*	Github: [GitHub](https://github.com/)
 *	styleLint: [css linter](https://stylelint.io/)
 *	eslint: [js linter](https://eslint.org/)
 *	Json: [Json](https://www.json.org/json-en.html)
