@@ -63,6 +63,7 @@ As a new developer theres a lot of words out there you may not have heard before
 * PR - Pull Request
 * VS - Visual Studio
 * LTI - 
+* linter - code style guide checker
 
 ### Tools
 * 	React Js: [Component based JS library used to make Obojobo](https://reactjs.org/)
