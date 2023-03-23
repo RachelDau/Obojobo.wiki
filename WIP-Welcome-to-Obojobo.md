@@ -68,15 +68,15 @@ As a new developer theres a lot of words out there you may not have heard before
 * 	React Js: [Component based JS library used to make Obojobo](https://reactjs.org/)
 *	Git
 *	Github: 
-*	styleLint: [css linter]https://stylelint.io/ 
-*	eslint: [js linter] https://eslint.org/
+*	styleLint: [css linter](https://stylelint.io/)
+*	eslint: [js linter](https://eslint.org/)
 *	Json: [Json](https://www.json.org/json-en.html)
-*	Jest: [javascript testing]https://jestjs.io/
+*	Jest: [javascript testing](https://jestjs.io/)
 *	Yarn: https://yarnpkg.com/
 *	Slate js: https://docs.slatejs.org/
 *	Postico:  https://eggerapps.at/postico/v1.php
-*	Embedded sql
-*	Prettier https://prettier.io/
+*	Embedded sql:
+*	Prettier: https://prettier.io/
 *	Npm: https://www.npmjs.com/
 *	Docker: [database](https://www.docker.com/resources/what-container/)
 *	Express: [wrapper for node.js to simplify it](https://expressjs.com/)
