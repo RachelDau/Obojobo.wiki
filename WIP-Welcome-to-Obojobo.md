@@ -76,7 +76,6 @@ As a new developer theres a lot of words out there you may not have heard before
 *	Yarn: https://yarnpkg.com/
 *	Slate js: https://docs.slatejs.org/
 *	Postico:  https://eggerapps.at/postico/v1.php
-*	Embedded sql:
 *	Prettier: https://prettier.io/
 *	Npm: https://www.npmjs.com/
 *	Docker: [database](https://www.docker.com/resources/what-container/)
