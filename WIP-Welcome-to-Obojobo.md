@@ -29,8 +29,8 @@ Checkout this navigation glossary for a more specific breakdown of terms and fun
 ## Your First Test Issue
 The first issue new developers are assigned is this training issue [Red Alert](https://github.com/ucfopen/Obojobo/issues/89)
 
-https://www.youtube.com/watch?v=FGkQ1jbY23E
-[![navigating video](https://user-images.githubusercontent.com/112724541/227216358-d0707067-0b09-4269-9b3d-fc656e40426f.png)](https://www.youtube.com/watch?v=FGkQ1jbY23E)
+[![navigating video](https://user-images.githubusercontent.com/112724541/227233274-a5f68874-fcd7-4f21-a1ba-c2206ede7e27.png)](https://www.youtube.com/watch?v=FGkQ1jbY23E)
+
 
 If you get stuck here is a outdated but still helpful guide through the issue [Walkthrough of the Training Issue](https://github.com/ucfopen/Obojobo/wiki/UCF:-Walkthrough-of-the-Training-Issue)
 
