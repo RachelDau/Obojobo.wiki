@@ -7,14 +7,16 @@ Checkout the Project Repository [Obojobo](https://github.com/ucfopen/Obojobo)
 Before you can start working you need to set up your environment
 [Setting up a Developer Environment](https://github.com/ucfopen/Obojobo/wiki/Setting-up-a-developer-environment)
 
-## Starting up 
-Info about staring the project up can be found on the [Obojobo](https://github.com/ucfopen/Obojobo) read me
-Once the database is ready to go and you have starting running `yarn dev` obojobo can usually be found at local host `https://127.0.0.1:8080/dev`
-
 Additionally, some extras that may help you to install are
 * [React Developer Tools](https://react.dev/learn/react-developer-tools)
 * Code Spell Checking VS Extension
 * Live Share VS Extentsion
+
+## Starting up 
+Info about staring the project up can be found on the [Obojobo](https://github.com/ucfopen/Obojobo) read me
+Once the database is ready to go and you have starting running `yarn dev` obojobo can usually be found at local host `https://127.0.0.1:8080/dev`
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/CnC3Dnfb48U" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 
 ## Navigating Obojobo
 Obojobo is a lot of files, heres a few resources to help you find what you need
