@@ -49,8 +49,9 @@ Keep in mind the [Developer Code Style Guide](https://github.com/ucfopen/Obojobo
 ## Reviewing Other PRs
 1. Add the user as remote if not added before 
 2. Fetch that remote and checkout the branch in question
-3. Review and test the code locally
-4. Leave feedback in the comments on Github and either approve or reject the PR
+3. Run yarn
+4. Review and test the code locally
+5. Leave feedback in the comments on Github and either approve or reject the PR
 
 ## Terminology & Tools
 As a new developer theres a lot of words out there you may not have heard before. Please add new ones to this list as you learn more.
