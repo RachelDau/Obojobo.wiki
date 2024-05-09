@@ -13,6 +13,7 @@ just the info Rachel loved to reference
 `git checkout vutoan/issue/1473-youtube-focus-issue`
 
 ## Unit Test Problems
+When you didn't do anything to cause random test errors on a branch you haven't even edited then try this to rule out a yarn issue
 make sure you are in the root directory or this will not work
 
 1. clean that cache
