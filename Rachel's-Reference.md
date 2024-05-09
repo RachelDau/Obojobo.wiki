@@ -35,7 +35,7 @@ This will move your branch back 1 commit and save nothing of the old head. The s
 * `git stash pop` (pops the changes off the top of the stack)
 * `git stash apply` (applies changes without poping them from the top of the stack)
 
-##Database Issues
+## Database Issues
 
 If the error is port already in use or something like that check the port `lsof -i tcp:8080` will list whats accessing the port. `kill -9 65295` where 65295 is whatever pid of the process is will end the process. I usually kill all processes and start again with `yarn dev`
 
